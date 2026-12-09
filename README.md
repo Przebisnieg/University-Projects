@@ -36,7 +36,9 @@ The repository includes projects of varying complexity, from smaller programming
 
 | **Project** | **Description** | **Technologies** | **Degree** |
 |---|---|---|---|
-| [Partial Digest Problem Solver — Tabu Search](partial-digest-tabu-search/) | A desktop application solving the Partial Digest Problem using the Tabu Search metaheuristic. Includes instance generation, configurable optimization parameters, and results analysis. | C#, .NET 8, Windows Forms, Tabu Search | MSc |
+| [Partial Digest Problem Solver — Tabu Search](partial-digest-tabu-search/) | A desktop application solving the Partial Digest Problem using the Tabu Search metaheuristic. Includes instance generation, configurable optimization parameters, and results analysis. | C#, .NET 8, Windows Forms, Tabu Search | MSc | 
+| [Scheduling Optimization — Branch and Bound & Genetic Algorithm](scheduling-optimization/) | Two Python implementations exploring exact and heuristic approaches to machine scheduling, including maintenance breaks and machine availability constraints. | Python, NumPy, Matplotlib, Jupyter Notebook | MSc |
+
 
 
 ### 1. Partial Digest Problem Solver — Tabu Search
@@ -63,6 +65,35 @@ It implements the Tabu Search metaheuristic to explore candidate solutions and f
 **Academic context:** MSc in Bioinformatics — Advanced Programming
 
 **[Source Code and Documentation](partial-digest-tabu-search/)**
+
+
+### 2. Scheduling Optimization — Branch and Bound & Genetic Algorithm
+
+An academic project developed during the first semester of my Master's degree in Bioinformatics as part of the Advanced Optimization Methods course.
+
+The project explores two approaches to scheduling optimization: an exact Branch and Bound method for a two-machine Open Shop problem and a genetic algorithm for scheduling with machine availability windows.
+
+Both implementations focus on minimizing the overall schedule completion time (makespan), while addressing different scheduling constraints.
+
+**Key features:**
+- Branch and Bound optimization with lower-bound pruning
+- Genetic algorithm with tournament selection, crossover, and mutation
+- Random instance generation
+- Machine maintenance and availability constraints
+- Configurable optimization parameters
+- Makespan evaluation
+- Gantt chart visualization
+- Manual and automatic scheduling inputs
+
+**Technologies:** Python, NumPy, Matplotlib, Jupyter Notebook
+
+**Academic context:** MSc in Bioinformatics — Advanced Optimization Methods
+
+**[Source Code and Documentation](scheduling-optimization/)**
+
+
+
+
 
 ## Repository Organization
 
