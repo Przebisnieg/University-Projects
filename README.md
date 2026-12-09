@@ -33,13 +33,36 @@ The repository includes projects of varying complexity, from smaller programming
 
 ## Projects
 
-The repository is organized into individual project directories, each containing its source code and relevant documentation.
 
-| Project | Description | Technologies | Degree |
+| **Project** | **Description** | **Technologies** | **Degree** |
 |---|---|---|---|
-| *Projects will be added progressively.* | | | |
+| [Partial Digest Problem Solver — Tabu Search](partial-digest-tabu-search/) | A desktop application solving the Partial Digest Problem using the Tabu Search metaheuristic. Includes instance generation, configurable optimization parameters, and results analysis. | C#, .NET 8, Windows Forms, Tabu Search | MSc |
 
-Each project will include a dedicated README describing its purpose, implementation, technologies, and academic context.
+
+### 1. Partial Digest Problem Solver — Tabu Search
+
+An academic project developed during the first semester of my Master's degree in Bioinformatics as part of the Advanced Programming course.
+
+The application addresses the Partial Digest Problem (PDP), a combinatorial reconstruction problem involving the identification of point positions from pairwise distance data.
+
+It implements the Tabu Search metaheuristic to explore candidate solutions and find point configurations that reproduce the required distances.
+
+**Key features:**
+- Partial Digest Problem instance generation
+- Support for noisy and manually defined instances
+- Tabu Search optimization with configurable parameters
+- Neighborhood exploration and tabu restrictions
+- Restart and early-stopping mechanisms
+- Asynchronous algorithm execution
+- Solution quality analysis and execution statistics
+- TXT report export
+- Windows Forms graphical interface
+
+**Technologies:** C#, .NET 8, Windows Forms, Tabu Search
+
+**Academic context:** MSc in Bioinformatics — Advanced Programming
+
+**[Source Code and Documentation](partial-digest-tabu-search/)**
 
 ## Repository Organization
 
