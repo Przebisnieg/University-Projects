@@ -152,4 +152,4 @@ The project is preserved as an example of database application development using
 
 The available source consists of the application export, and the original database environment has not been reproduced as part of this repository.
 
-This project was developed as part of university coursework. AI tools may have been used to assist with documentation or subsequent preparation for publication.
+This project was developed as part of university coursework. 
