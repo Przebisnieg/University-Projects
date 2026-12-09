@@ -39,6 +39,8 @@ The repository includes projects of varying complexity, from smaller programming
 | [Partial Digest Problem Solver — Tabu Search](partial-digest-tabu-search/) | A desktop application solving the Partial Digest Problem using the Tabu Search metaheuristic. Includes instance generation, configurable optimization parameters, and results analysis. | C#, .NET 8, Windows Forms, Tabu Search | MSc | 
 | [Scheduling Optimization — Branch and Bound & Genetic Algorithm](scheduling-optimization/) | Two Python implementations exploring exact and heuristic approaches to machine scheduling, including maintenance breaks and machine availability constraints. | Python, NumPy, Matplotlib, Jupyter Notebook | MSc | 
 | [MedManager — Medical Database Application](medmanager-oracle-apex/) | An Oracle APEX application for managing healthcare facilities, doctors, appointments, medical examinations, and medical history. | Oracle APEX, SQL, PL/SQL | MSc |
+| [RNA Structural Bioinformatics](rna-structural-bioinformatics/) | Five laboratory exercises exploring RNA secondary and tertiary structures, motif identification, structural annotations, and 3D structure comparison. | Python, Jupyter Notebook, NumPy, Biopython | MSc |
+
 
 
 
@@ -117,6 +119,28 @@ The application provides database-driven interfaces for managing healthcare faci
 **Academic context:** MSc in Bioinformatics — Database Systems
 
 **[Source Code and Documentation](medmanager-oracle-apex/)**
+
+
+### 4. RNA Structural Bioinformatics
+
+A collection of five laboratory exercises completed during my Master's degree in Bioinformatics at Poznań University of Technology.
+
+The project explores computational methods for analyzing RNA secondary and tertiary structures, including structural representations, motif detection, and comparison of three-dimensional RNA models.
+
+**Key topics:**
+- RNA dot-bracket and BPSEQ representations
+- Secondary-structure motif identification
+- RNA sequence alignment and structural analysis
+- GNRA and UNCG motif detection using DSSR data
+- PDB structure parsing and base-pair analysis
+- RNA 3D structure comparison using RMSD and MCQ
+- Processing biological sequence and structural data
+
+**Technologies:** Python, Jupyter Notebook, NumPy, Biopython
+
+**Academic context:** MSc in Bioinformatics — Structural Bioinformatics of RNA
+
+**[Source Code and Documentation](rna-structural-bioinformatics/)**
 
 
 
