@@ -225,4 +225,4 @@ The original implementations have been preserved primarily as examples of academ
 
 Possible future improvements include organizing the datasets into standardized formats, replacing local file paths with relative paths, and creating more reproducible analysis workflows.
 
-This project was developed as part of university coursework. AI tools may have been used to assist with documentation or subsequent preparation for publication.
+This project was developed as part of university coursework. 
