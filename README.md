@@ -37,7 +37,9 @@ The repository includes projects of varying complexity, from smaller programming
 | **Project** | **Description** | **Technologies** | **Degree** |
 |---|---|---|---|
 | [Partial Digest Problem Solver — Tabu Search](partial-digest-tabu-search/) | A desktop application solving the Partial Digest Problem using the Tabu Search metaheuristic. Includes instance generation, configurable optimization parameters, and results analysis. | C#, .NET 8, Windows Forms, Tabu Search | MSc | 
-| [Scheduling Optimization — Branch and Bound & Genetic Algorithm](scheduling-optimization/) | Two Python implementations exploring exact and heuristic approaches to machine scheduling, including maintenance breaks and machine availability constraints. | Python, NumPy, Matplotlib, Jupyter Notebook | MSc |
+| [Scheduling Optimization — Branch and Bound & Genetic Algorithm](scheduling-optimization/) | Two Python implementations exploring exact and heuristic approaches to machine scheduling, including maintenance breaks and machine availability constraints. | Python, NumPy, Matplotlib, Jupyter Notebook | MSc | 
+| [MedManager — Medical Database Application](medmanager-oracle-apex/) | An Oracle APEX application for managing healthcare facilities, doctors, appointments, medical examinations, and medical history. | Oracle APEX, SQL, PL/SQL | MSc |
+
 
 
 
@@ -91,6 +93,30 @@ Both implementations focus on minimizing the overall schedule completion time (m
 
 **[Source Code and Documentation](scheduling-optimization/)**
 
+
+### 3. MedManager — Medical Database Application
+
+An academic database application developed in 2025 during my Master's degree in Bioinformatics at Poznań University of Technology.
+
+MedManager is a prototype healthcare information management system created with Oracle APEX, SQL, and PL/SQL.
+
+The application provides database-driven interfaces for managing healthcare facilities, doctors, appointments, medical examinations, and medical history.
+
+**Key features:**
+- Healthcare facility and doctor management
+- Medical appointment management
+- Medical examination records
+- Medical history and appointment details
+- User management
+- SQL-based reports and data entry forms
+- PL/SQL database processing
+- Oracle APEX authentication
+
+**Technologies:** Oracle APEX, SQL, PL/SQL, Oracle Database
+
+**Academic context:** MSc in Bioinformatics — Database Systems
+
+**[Source Code and Documentation](medmanager-oracle-apex/)**
 
 
 
