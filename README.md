@@ -39,7 +39,9 @@ The repository includes projects of varying complexity, from smaller programming
 | [Partial Digest Problem Solver — Tabu Search](partial-digest-tabu-search/) | A desktop application solving the Partial Digest Problem using the Tabu Search metaheuristic. Includes instance generation, configurable optimization parameters, and results analysis. | C#, .NET 8, Windows Forms, Tabu Search | MSc | 
 | [Scheduling Optimization — Branch and Bound & Genetic Algorithm](scheduling-optimization/) | Two Python implementations exploring exact and heuristic approaches to machine scheduling, including maintenance breaks and machine availability constraints. | Python, NumPy, Matplotlib, Jupyter Notebook | MSc | 
 | [MedManager — Medical Database Application](medmanager-oracle-apex/) | An Oracle APEX application for managing healthcare facilities, doctors, appointments, medical examinations, and medical history. | Oracle APEX, SQL, PL/SQL | MSc |
-| [RNA Structural Bioinformatics](rna-structural-bioinformatics/) | Five laboratory exercises exploring RNA secondary and tertiary structures, motif identification, structural annotations, and 3D structure comparison. | Python, Jupyter Notebook, NumPy, Biopython | MSc |
+| [RNA Structural Bioinformatics](rna-structural-bioinformatics/) | Five laboratory exercises exploring RNA secondary and tertiary structures, motif identification, structural annotations, and 3D structure comparison. | Python, Jupyter Notebook, NumPy, Biopython | MSc | 
+| [Retinal Blood Vessel Segmentation — Medical Image Analysis](medical-image-analysis/) | Retinal fundus image segmentation using image preprocessing, feature extraction, Random Forest classification, and Convolutional Neural Networks. | Python, OpenCV, scikit-image, scikit-learn, TensorFlow, Keras | Academic |
+
 
 
 
