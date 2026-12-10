@@ -166,27 +166,28 @@ The repository documents experimental methods and results rather than a clinical
 - Jupyter Notebook
 - Joblib
 
+
 ## Project Structure
 
-The main implementation is contained in the `Naczynia_w4.ipynb` notebook.
-
-A suggested portfolio structure is:
+The main implementation is provided as a Jupyter Notebook, while the PDF contains the original experimental results, visualizations, and evaluation.
 
 ```text
 medical-image-analysis/
-├── Naczynia_w4.ipynb
+├── Naczynia_w4_clean.ipynb
+├── Naczynia_w4.pdf
 ├── examples/
-│   ├── original/
-│   ├── ground-truth/
-│   ├── preprocessing/
-│   └── predictions/
-├── requirements.txt
+│   ├── healthy_04_h/
+│   ├── diabetic_retinopathy_08_dr/
+│   └── README.md
 └── README.md
 ```
 
-The example directories can contain selected input images, manually annotated vessel masks, preprocessing results, and segmentation predictions.
+The notebook contains the implementation without saved execution outputs to reduce its file size.
 
-Large trained models, intermediate datasets, and duplicated experimental files are not required for presenting the project.
+The PDF preserves the original experimental results, while the `examples/` directory contains selected images illustrating preprocessing, vessel segmentation, model predictions, and error analysis.
+
+Large trained models and intermediate datasets are excluded from this portfolio version.
+
 
 ## Running the Project
 
@@ -270,4 +271,4 @@ The original implementations have been preserved to demonstrate the methods and 
 
 Possible future improvements include more systematic model benchmarking, improved data management, cross-validation, additional segmentation architectures, and a fully reproducible training pipeline.
 
-This project was developed as part of university coursework. AI tools may have been used to assist with documentation or subsequent preparation for publication.
+This project was developed as part of university coursework. 
